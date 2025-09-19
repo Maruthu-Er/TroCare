@@ -1,0 +1,266 @@
+
+/* Lead Generation Section */
+.lead-generation-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  display: flex;
+  align-items: center;
+}
+
+/* Report Container */
+.report-container {
+  background: linear-gradient(145deg, #dbeafe 0%, #bfdbfe 100%);
+  border-radius: 24px;
+  padding: 3rem 2rem;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+}
+
+.report-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Report Header */
+.report-header {
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 1rem;
+}
+
+.report-icon {
+  flex-shrink: 0;
+}
+
+.report-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.report-subtitle {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Chart Styles */
+.chart-container {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.semicircle-chart {
+  position: relative;
+  display: inline-block;
+}
+
+.chart-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  text-align: center;
+}
+
+.chart-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.chart-percentage {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.chart-footer {
+  margin-top: 1rem;
+}
+
+.engagement-badge {
+  background: #10b981;
+  color: white;
+  padding: 0.375rem 1rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Content Container */
+.content-container {
+  padding: 1rem;
+}
+
+.main-heading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 1.125rem;
+  color: #6b7280;
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+.demo-button {
+  background: #dee8f8;
+  color: #1677FF;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 3.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.demo-button:hover {
+  background: #2563eb;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+/* Image Container */
+.img-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.img-container img:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .main-heading {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .lead-generation-section {
+    padding: 3rem 0;
+  }
+  
+  .report-container {
+    margin-bottom: 2rem;
+    padding: 2rem 1.5rem;
+  }
+  
+  .main-heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .lead-generation-section {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+  
+  .report-container {
+    padding: 1.5rem 1rem;
+    border-radius: 16px;
+  }
+  
+  .report-card {
+    padding: 1.5rem;
+  }
+  
+  .main-heading {
+    font-size: 1.75rem;
+    text-align: center;
+  }
+  
+  .description {
+    font-size: 1rem;
+    text-align: center;
+  }
+  
+  .demo-button {
+    display: block;      
+    margin: 0 auto;        
+    padding: 12px 24px;
+    font-size: 0.95rem;
+  }
+  
+  .chart-percentage {
+    font-size: 1.75rem;
+  }
+  
+  .semicircle-chart svg {
+    width: 180px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 576px) {
+  .main-heading {
+    font-size: 1.5rem;
+  }
+  
+  .description {
+    font-size: 0.95rem;
+  }
+  
+  .report-container {
+    padding: 1rem;
+  }
+  
+  .semicircle-chart svg {
+    width: 160px;
+    height: 90px;
+  }
+  
+  .chart-percentage {
+    font-size: 1.5rem;
+  }
+}
+
+/* Smooth Animations */
+.img-container {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.content-container {
+  animation: fadeInRight 0.8s ease-out 0.2s both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Hover Effects */
+.report-card:hover {
+  transform: translateY(-2px);
+  transition: transform 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
